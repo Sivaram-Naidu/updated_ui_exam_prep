@@ -1,0 +1,53 @@
+/* client/css/components.css */
+
+.brand-yellow {
+  color: #facc15;
+}
+
+.bg-brand-yellow {
+  background-color: #facc15;
+}
+.bg-brand-yellow:hover {
+  background-color: #eab308;
+}
+
+.nav-link {
+  color: #d1d5db;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #facc15;
+}
+
+.cta-button {
+  transition: all 0.3s ease;
+  /* UPDATED: Changed green shadow to a dark gray/black tint */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(250, 204, 21, 0.3);
+}
+
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-nav-link {
+  font-size: 1.125rem; /* text-lg */
+  font-weight: 500; /* font-medium */
+  color: #e5e7eb; /* text-gray-200 */
+  transition: color 0.2s ease-in-out;
+}
+.mobile-nav-link:hover {
+  color: #facc15; /* hover:text-brand-yellow */
+}

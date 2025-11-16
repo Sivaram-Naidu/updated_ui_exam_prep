@@ -1,0 +1,48 @@
+/* client/css/exam.css */
+
+.question-palette {
+  background-color: #ffffff; /* bg-white */
+  border-radius: 8px; /* rounded-lg */
+  padding: 1.25rem; /* p-5 */
+  border: 1px solid #e5e7eb; /* border-gray-200 */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+html.dark .question-palette {
+  background-color: #111827; /* dark:bg-gray-900 */
+  border-color: #374151; /* dark:border-gray-700 */
+}
+
+/* Radio button styles removed, using Tailwind in JS */
+
+#question-nav-grid {
+  /* UPDATED: Reduced max-height to make room for buttons */
+  max-height: 18rem;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+#question-nav-grid::-webkit-scrollbar {
+  width: 8px;
+}
+
+#question-nav-grid::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+html.dark #question-nav-grid::-webkit-scrollbar-track {
+  background: #374151;
+}
+
+#question-nav-grid::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+html.dark #question-nav-grid::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+}
+
+#question-nav-grid::-webkit-scrollbar-thumb:hover {
+  background: #facc15;
+}

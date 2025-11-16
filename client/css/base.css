@@ -1,0 +1,20 @@
+/* client/css/base.css */
+
+body {
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden; /* This prevents horizontal scrolling */
+}
+
+#landing-page-view,
+#dashboard-view {
+  background-color: #0d0d0d;
+  color: #e5e7eb;
+}
+
+#exam-view {
+  background-color: #f3f4f6;
+}
+
+html.dark #exam-view {
+  background-color: #111827;
+}

@@ -1,0 +1,27 @@
+/* client/css/dashboard.css */
+
+.dashboard-exam-card {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dashboard-exam-card:hover {
+  transform: translateY(-5px);
+  border-color: #facc15;
+}
+
+.dashboard-exam-card h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-exam-card p {
+  color: #9ca3af;
+}
